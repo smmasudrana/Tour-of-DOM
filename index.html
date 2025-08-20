@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour of DOM</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+    <main id="main-container">
+        <h1 id="webtitle">welcome to my dom</h1>
+
+        <section class="allFriends">
+            <ul id="just-friend">
+                <li class="justFriend">shafayet</li>
+                <li id="closeFriend">rafayet</li>
+                <li class="justFriend">kafayet</li>
+                <li class="justFriend">tafayet</li>
+            </ul>
+        </section>
+
+        <section class="allFoods">
+            <h1 id="foodsTitle">There are some my favorite foods</h1>
+            <ul>
+                <li>khicuri</li>
+                <li>biriyani</li>
+                <li>beef</li>
+                <li>mutton</li>
+            </ul>
+        </section>
+
+        <section id="players-container">
+            <h1>Players</h1>
+            <ul id="player-list">
+                <li>messi</li>
+                <li>pele</li>
+                <li>ronaldo</li>
+                <li>embappe</li>
+            </ul>
+        </section>
+        
+    </main>
+    <script>
+        // // console.log('hello from javascript')
+        // // console.log('document object model')
+
+        const student = {
+            name: 'abul mia',
+            id: 546,
+            study: function (subject) {
+                console.log('studing subject', subject)
+            }
+        }
+
+        const listCollection = document.getElementsByTagName('li');
+        console.log(listCollection);
+        for (const li of listCollection) {
+            console.log(li.innerText);
+        }
+
+        //all h1 tags
+        const allHeadings = document.getElementsByTagName('h1');
+        for (const heading of allHeadings) {
+            console.log(heading.innerText);
+        };
+
+        //get by id
+        const siteTitle = document.getElementById('webtitle');
+        console.log(siteTitle.innerText);
+        siteTitle.innerText = 'there are some friends of my'
+
+        const friendFullName = document.getElementById('closeFriend');
+        console.log(friendFullName);
+        friendFullName.innerText = 'Rafayet Sarker';
+
+        //get by class name
+        const justFriends = document.getElementsByClassName('justFriend');
+        console.log(justFriends);
+
+        for (const frnd of justFriends) {
+            console.log(frnd.innerText);
+        }
+
+        //querySelectorAll
+        const valoBondhu = document.querySelectorAll('.allFriends .justFriend');
+        for(const vfrnd of valoBondhu){
+            console.log(vfrnd.innerText);
+        }
+
+
+    </script>
+    <script src="script.js"></script>
+    <script src="child.js"></script>
+    <script src="append.js"></script>
+</body>
+
+</html>

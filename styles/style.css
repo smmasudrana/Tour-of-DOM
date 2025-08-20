@@ -1,0 +1,23 @@
+#webtitle{
+    color: green;
+}
+body{
+    margin: 20px;
+}
+
+.bg{
+    background-color: red;
+}
+
+.bold{
+    font-weight: 700;
+}
+
+.section-card{
+    background-color: bisque;
+    color: green;
+    padding: 20px;
+    border: 5px solid green;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
